@@ -2,8 +2,9 @@
 
 **100% CPU, cloud-native Document AI engine and read-only FastMCP server that turns unstructured industrial maintenance manuals & SOP PDFs into schema-validated engineering specs, checkable NR-12/LOTO safety checklists, spare-parts BOMs, and printable Work Order PDFs — with page-level citation provenance.**
 
-> **Live Demo:** _Deploying to Google Cloud Run (`.cloud.run`) — see Deployment section below._
+> **Live Demo:** <https://maintspec-ai-7e7bh2xyoa-wl.a.run.app> (Google Cloud Run, `us-west2`)
 > **Repository:** <https://github.com/italovienna-sketch/maintspec-ai>
+> **CI:** [MaintSpec AI CI](https://github.com/italovienna-sketch/maintspec-ai/actions/workflows/ci.yml)
 
 ---
 
@@ -107,13 +108,13 @@ docker run --rm -p 8080:8080 maintspec-ai:local
 
 ### 3. Connect `/mcp` to Antigravity, Claude Desktop, or Cursor
 
-Add this server block to your `mcp_config.json` (replace `http://localhost:8080` with your deployed `.cloud.run` or `.run.app` URL):
+Add this server block to your `mcp_config.json` (live Cloud Run deployment shown; swap with `http://localhost:8080/mcp` for local dev):
 
 ```json
 {
   "mcpServers": {
     "maintspec-ai": {
-      "url": "http://localhost:8080/mcp",
+      "url": "https://maintspec-ai-7e7bh2xyoa-wl.a.run.app/mcp",
       "transport": "streamable-http"
     }
   }
