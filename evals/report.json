@@ -1,0 +1,64 @@
+{
+  "generated_at": "2026-12-26T01:07:59.642640+00:00",
+  "execution_mode": "deterministic",
+  "parser_backend": "pdfplumber",
+  "manuals_evaluated": 3,
+  "threshold_pct": 90.0,
+  "passed": true,
+  "metrics": {
+    "pydantic_schema_pass_rate": 100.0,
+    "torque_and_interval_exact_match": 100.0,
+    "mandatory_safety_step_recall": 100.0,
+    "page_citation_faithfulness": 100.0,
+    "bom_sku_recall": 100.0,
+    "fault_code_recall": 100.0,
+    "latency_p50_ms": 567.5,
+    "latency_p95_ms": 621.12
+  },
+  "counts": {
+    "schema_passes": "3/3",
+    "torque_and_interval": "26/26",
+    "safety_steps": "18/18",
+    "citations_faithful": "72/72",
+    "bom_skus": "16/16",
+    "fault_codes": "12/12"
+  },
+  "per_manual": [
+    {
+      "manual_id": "centrifugal_pump_sop",
+      "document_id_match": true,
+      "schema_valid": true,
+      "safety_recall_pct": 100.0,
+      "torque_interval_match_pct": 100.0,
+      "bom_sku_recall_pct": 100.0,
+      "fault_code_recall_pct": 100.0,
+      "citation_faithfulness_pct": 100.0,
+      "citation_count": 25,
+      "latency_ms": 621.12
+    },
+    {
+      "manual_id": "mixproof_valve_maintenance",
+      "document_id_match": true,
+      "schema_valid": true,
+      "safety_recall_pct": 100.0,
+      "torque_interval_match_pct": 100.0,
+      "bom_sku_recall_pct": 100.0,
+      "fault_code_recall_pct": 100.0,
+      "citation_faithfulness_pct": 100.0,
+      "citation_count": 23,
+      "latency_ms": 506.19
+    },
+    {
+      "manual_id": "nr12_loto_procedure",
+      "document_id_match": true,
+      "schema_valid": true,
+      "safety_recall_pct": 100.0,
+      "torque_interval_match_pct": 100.0,
+      "bom_sku_recall_pct": 100.0,
+      "fault_code_recall_pct": 100.0,
+      "citation_faithfulness_pct": 100.0,
+      "citation_count": 24,
+      "latency_ms": 567.5
+    }
+  ]
+}

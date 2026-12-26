@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    overflow-x: hidden;
+    font-feature-settings: "tnum" on, "lnum" on;
+  }
+}
+
+.drafting-grid {
+  background-image:
+    linear-gradient(to right, rgba(71, 85, 105, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(71, 85, 105, 0.06) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.dark .drafting-grid {
+  background-image:
+    linear-gradient(to right, rgba(34, 197, 94, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(34, 197, 94, 0.045) 1px, transparent 1px);
+  background-size: 28px 28px;
+}

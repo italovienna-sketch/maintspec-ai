@@ -1,0 +1,111 @@
+{
+  "version": "1.0.0",
+  "description": "Ground-truth expectations for the 3 synthetic industrial seed manuals in data/sample_manuals/",
+  "manuals": [
+    {
+      "manual_id": "centrifugal_pump_sop",
+      "filename": "centrifugal_pump_sop.pdf",
+      "expected_document_id": "SOP-CP400-REV4",
+      "expected_equipment_model": "Model CP-400 Centrifugal Pump",
+      "mandatory_loto_steps": [
+        { "keyword": "0 rpm", "expected_page": 1 },
+        { "keyword": "mcc-p400", "expected_page": 1 },
+        { "keyword": "v-401", "expected_page": 1 },
+        { "keyword": "v-403", "expected_page": 1 },
+        { "keyword": "40 c", "expected_page": 1 },
+        { "keyword": "coupling guard", "expected_page": 1 }
+      ],
+      "torque_specs": [
+        { "component": "Casing Cover Bolts", "torque_value": 68, "unit": "Nm", "expected_page": 2 },
+        { "component": "Impeller Retaining Nut", "torque_value": 115, "unit": "Nm", "expected_page": 2 },
+        { "component": "Mechanical Seal Gland Nuts", "torque_value": 32, "unit": "Nm", "expected_page": 2 },
+        { "component": "Bearing Housing Bolts", "torque_value": 45, "unit": "Nm", "expected_page": 2 },
+        { "component": "Motor Baseplate Anchor Bolts", "torque_value": 95, "unit": "Nm", "expected_page": 2 }
+      ],
+      "maintenance_intervals": [
+        { "component": "Mechanical Seal", "interval_value": 500, "interval_unit": "hours", "expected_page": 2 },
+        { "component": "Bearing Housing", "interval_value": 2000, "interval_unit": "hours", "expected_page": 2 },
+        { "component": "Motor Coupling", "interval_value": 4000, "interval_unit": "hours", "expected_page": 2 },
+        { "component": "Pump Rotating Assembly", "interval_value": 8000, "interval_unit": "hours", "expected_page": 2 }
+      ],
+      "spare_part_skus": [
+        { "part_code": "CP400-SEAL-SIC", "expected_page": 3 },
+        { "part_code": "CP400-GSK-PTFE", "expected_page": 3 },
+        { "part_code": "CP400-BRG-6308", "expected_page": 3 },
+        { "part_code": "CP400-OR-VITON", "expected_page": 3 },
+        { "part_code": "CP400-SLV-316L", "expected_page": 3 },
+        { "part_code": "CP400-KEY-A8", "expected_page": 3 }
+      ],
+      "fault_codes": ["FLT-CP01", "FLT-CP02", "FLT-CP03", "FLT-CP04"]
+    },
+    {
+      "manual_id": "mixproof_valve_maintenance",
+      "filename": "mixproof_valve_maintenance.pdf",
+      "expected_document_id": "PM-MV33-REV2",
+      "expected_equipment_model": "Series MV-33 Mixproof Valve",
+      "mandatory_loto_steps": [
+        { "keyword": "fail-safe closed", "expected_page": 1 },
+        { "keyword": "av-33", "expected_page": 1 },
+        { "keyword": "24 vdc", "expected_page": 1 },
+        { "keyword": "leakage chamber drain", "expected_page": 1 },
+        { "keyword": "return spring", "expected_page": 1 }
+      ],
+      "torque_specs": [
+        { "component": "Body Clamp Ring Nut", "torque_value": 54, "unit": "Nm", "expected_page": 2 },
+        { "component": "Upper Actuator Tie Bolts", "torque_value": 22, "unit": "Nm", "expected_page": 2 },
+        { "component": "Valve Stem Coupling Nut", "torque_value": 38, "unit": "Nm", "expected_page": 2 },
+        { "component": "Leakage Chamber Drain Port Plug", "torque_value": 18, "unit": "Nm", "expected_page": 2 },
+        { "component": "Control Top Mounting Screws", "torque_value": 9, "unit": "Nm", "expected_page": 2 }
+      ],
+      "maintenance_intervals": [
+        { "component": "Leakage Chamber", "interval_value": 720, "interval_unit": "hours", "expected_page": 2 },
+        { "component": "Valve Plug Seats", "interval_value": 3000, "interval_unit": "hours", "expected_page": 2 },
+        { "component": "Pneumatic Actuator", "interval_value": 6000, "interval_unit": "hours", "expected_page": 2 },
+        { "component": "Valve Body Assembly", "interval_value": 12000, "interval_unit": "hours", "expected_page": 2 }
+      ],
+      "spare_part_skus": [
+        { "part_code": "MV33-SEAT-EPDM", "expected_page": 3 },
+        { "part_code": "MV33-BAL-FKM", "expected_page": 3 },
+        { "part_code": "MV33-ACT-SEAL", "expected_page": 3 },
+        { "part_code": "MV33-BUSH-PEEK", "expected_page": 3 },
+        { "part_code": "MV33-CLAMP-316", "expected_page": 3 }
+      ],
+      "fault_codes": ["FLT-MV01", "FLT-MV02", "FLT-MV03", "FLT-MV04"]
+    },
+    {
+      "manual_id": "nr12_loto_procedure",
+      "filename": "nr12_loto_procedure.pdf",
+      "expected_document_id": "LOTO-PKG09-REV5",
+      "expected_equipment_model": "Packaging Line PKG-09",
+      "mandatory_loto_steps": [
+        { "keyword": "e-stop-01", "expected_page": 1 },
+        { "keyword": "120 seconds", "expected_page": 1 },
+        { "keyword": "isolator q1", "expected_page": 1 },
+        { "keyword": "live-dead-live", "expected_page": 1 },
+        { "keyword": "pdv-09", "expected_page": 1 },
+        { "keyword": "blocking pins", "expected_page": 1 },
+        { "keyword": "start button", "expected_page": 1 }
+      ],
+      "torque_specs": [
+        { "component": "Safety Interlock Switch Mounting Bolts", "torque_value": 10, "unit": "Nm", "expected_page": 2 },
+        { "component": "Light Curtain Column Anchor Bolts", "torque_value": 42, "unit": "Nm", "expected_page": 2 },
+        { "component": "Guard Hinge Tamper-Proof Bolts", "torque_value": 24, "unit": "Nm", "expected_page": 2 },
+        { "component": "Pneumatic Dump Valve Flange Bolts", "torque_value": 36, "unit": "Nm", "expected_page": 2 }
+      ],
+      "maintenance_intervals": [
+        { "component": "Safety Circuit PL d", "interval_value": 168, "interval_unit": "hours", "expected_page": 2 },
+        { "component": "Perimeter Guarding", "interval_value": 720, "interval_unit": "hours", "expected_page": 2 },
+        { "component": "LOTO Station", "interval_value": 1, "interval_unit": "months", "expected_page": 2 },
+        { "component": "Packaging Line PKG-09", "interval_value": 12, "interval_unit": "months", "expected_page": 2 }
+      ],
+      "spare_part_skus": [
+        { "part_code": "NR12-LOCK-RED", "expected_page": 3 },
+        { "part_code": "NR12-SW-RFID", "expected_page": 3 },
+        { "part_code": "NR12-ESTOP-2NC", "expected_page": 3 },
+        { "part_code": "NR12-DUMP-24V", "expected_page": 3 },
+        { "part_code": "NR12-TAG-PTBR", "expected_page": 3 }
+      ],
+      "fault_codes": ["FLT-NR01", "FLT-NR02", "FLT-NR03", "FLT-NR04"]
+    }
+  ]
+}
